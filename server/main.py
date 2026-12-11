@@ -83,6 +83,5 @@ def main():
         conn, addr = server.accept()
         threading.Thread(target=handle_client, args=(conn, addr), daemon=True).start()
 
-
 if __name__ == "__main__":
     main()
