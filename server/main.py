@@ -51,6 +51,10 @@ def handle_client(conn, addr):
                     broadcast(encode({"type": JOIN, "user": name}), conn, clients)
                     conn.send(encode({"type": USERS, "list": all_users()}))
 
+                # --- USERS (client requested list) ---
+                elif mtype == USERS and name:
+                    conn.send(encode({"type": USERS, "list": all_users()}))
+
                 # --- PUBLIC MSG ---
                 elif mtype == MSG and name:
                     print(f"[{name}] {msg['text']}")
