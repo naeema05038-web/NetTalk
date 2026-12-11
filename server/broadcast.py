@@ -7,7 +7,6 @@ def broadcast(raw_bytes, sender_conn, clients):
             except:
                 pass   # dead socket — handled elsewhere
 
-
 def send_to_one(name, raw_bytes):
     """Unicast — for /msg."""
     from users import get_socket

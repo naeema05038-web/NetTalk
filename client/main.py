@@ -69,6 +69,5 @@ def main():
         print("\nLeaving NetTalk...")
         client.close()
 
-
 if __name__ == "__main__":
     main()
