@@ -15,3 +15,11 @@ def all_users():
 
 def is_taken(name):
     return name in users
+
+def rename_user(old_name, new_name, conn):
+    """Rename a user, keeping the same socket."""
+    if old_name in users and new_name not in users:
+        users.pop(old_name)
+        users[new_name] = conn
+        return True
+    return False
