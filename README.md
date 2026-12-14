@@ -12,6 +12,14 @@ The system includes:
 - Comprehensive admin moderation
 
 ---
+## 📸 Screenshots
+
+### Main Chat Interface
+![NetTalk Chat Interface](screenshots/chat.png)
+
+### Login & Registration
+<img width="1266" height="827" alt="image" src="https://github.com/user-attachments/assets/2dd08534-a6f5-45c5-8973-3fca475f0dcc" />
+
 
 ## Features (35+)
 
