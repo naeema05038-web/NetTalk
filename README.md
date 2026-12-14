@@ -125,4 +125,4 @@ Client-Server Architecture
 
 - Admin Test: Login as admin and test kick/mute/ban.
 
-```##📄 License:Created for educational purposes as part of a Computer Networks course.
+``` ## 📄 License:Created for educational purposes as part of a Computer Networks course.
