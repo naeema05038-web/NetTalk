@@ -1,0 +1,132 @@
+[07:27:23] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[07:27:51] AUTH FAIL naeema (127.0.0.1)
+[07:28:36] AUTH FAIL alice (127.0.0.1)
+[07:29:36] JOIN alice (127.0.0.1:62636)
+[07:29:48] MSG alice: hi
+[07:31:23] JOIN bob (127.0.0.1:55645)
+[07:33:04] MSG bob: hi
+[07:34:11] LEAVE alice
+[07:34:12] LEAVE bob
+[08:04:37] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[08:05:19] JOIN naeema (127.0.0.1:53235)
+[08:07:23] JOIN Atifa (127.0.0.1:61543)
+[08:07:48] ADMIN login Atifa
+[08:08:17] ADMIN Atifa muted naeema
+[08:08:21] ADMIN Atifa unmuted naeema
+[08:08:29] MSG Atifa: hi
+[08:09:35] DELETE Atifa #1
+[08:16:37] LEAVE Atifa
+[08:25:31] JOIN Tayiba (127.0.0.1:60413)
+[08:25:45] ADMIN login Tayiba
+[08:26:20] JOIN Atifa (127.0.0.1:58267)
+[08:27:34] MSG naeema: hello everyOne😂
+[08:28:29] ADMIN Tayiba kicked Atifa
+[08:28:29] KICK Atifa
+[08:29:01] ADMIN Tayiba baned naeema
+[08:29:01] KICK naeema
+[09:44:49] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[09:46:03] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[09:47:09] AUTH FAIL Naeema (127.0.0.1)
+[09:47:33] AUTH FAIL Naeema (127.0.0.1)
+[09:47:43] JOIN Naeema (127.0.0.1:64928)
+[09:48:02] ADMIN login Naeema
+[09:48:34] GROUP Naeema created NetTalk
+[09:50:10] JOIN obb (127.0.0.1:50823)
+[09:50:41] GROUP obb created bbb
+[09:52:23] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[09:53:18] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[09:53:50] JOIN n (127.0.0.1:55159)
+[09:55:27] JOIN b (127.0.0.1:59890)
+[09:55:53] ADMIN login b
+[09:56:28] GROUP b created netTalk
+[09:57:07] MSG [netTalk] b: hi
+[09:57:22] PM b -> n
+[09:57:39] JOINGROUP n netTalk
+[10:00:07] DELETE b #1
+[10:01:58] MSG [General] n: hi
+[11:17:19] MSG [netTalk] n: do you knowww what happend
+[11:53:10] AUTH FAIL n (127.0.0.1)
+[12:09:38] TIMEOUT n
+[12:09:38] TIMEOUT b
+[02:20:27] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[02:23:34] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[02:24:35] JOIN n (127.0.0.1:63256)
+[02:25:54] PHOTO n
+[02:26:07] ADMIN login n
+[02:26:54] AUTH FAIL b (127.0.0.1)
+[02:27:09] AUTH FAIL b (127.0.0.1)
+[02:27:31] AUTH FAIL bob (127.0.0.1)
+[02:27:45] AUTH FAIL naeema (127.0.0.1)
+[02:28:00] JOIN Afsana (127.0.0.1:62032)
+[02:28:31] PM Afsana -> n
+[02:29:08] PM Afsana -> n
+[02:30:11] GROUP n created NetTalk
+[02:34:38] PHOTO Afsana
+[02:41:39] PM Afsana -> n
+[04:38:27] TIMEOUT n
+[04:38:27] TIMEOUT Afsana
+[04:40:03] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[05:17:28] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[05:18:36] AUTH FAIL naeema (127.0.0.1)
+[05:18:56] AUTH FAIL Tayiba (127.0.0.1)
+[05:19:22] JOIN Rima (127.0.0.1:58307)
+[05:19:41] ADMIN login Rima
+[05:20:07] MSG [General] Rima: hi
+[05:20:16] DELETE Rima #1
+[05:21:02] PHOTO Rima
+[05:21:58] JOIN Tasfiya (127.0.0.1:49746)
+[05:22:25] PHOTO Tasfiya
+[05:22:30] PHOTO Tasfiya
+[05:22:36] AVATAR Tasfiya
+[05:22:44] LEAVE Tasfiya
+[05:23:26] JOIN Tasfiya (127.0.0.1:61637)
+[05:23:47] MSG [General] Tasfiya: hi😊
+[05:24:12] MSG [General] Rima: ⟪{"r":{"i":2,"n":"Tasfiya","t":"hi😊"}}⟫hlw 🤭
+[05:24:35] MSG [General] Rima: ⟪{"img":"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQ
+[05:25:08] PM Tasfiya -> Rima
+[05:25:21] PM Rima -> Tasfiya
+[05:58:53] TIMEOUT Rima
+[06:22:03] TIMEOUT Tasfiya
+[08:03:51] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[08:04:31] AUTH FAIL Tasfiya (127.0.0.1)
+[08:04:39] JOIN Tasfiya (127.0.0.1:54513)
+[08:04:50] MSG [General] Tasfiya: ⟪{"img":"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQ
+[08:06:02] JOIN Rima (127.0.0.1:53194)
+[08:06:13] ADMIN login Rima
+[08:06:15] ADMIN Rima muted Tasfiya
+[08:06:35] ADMIN Rima kicked Tasfiya
+[08:06:35] KICK Tasfiya
+[08:07:57] JOIN Tasfiya (127.0.0.1:63806)
+[08:08:29] JOIN aymaan (127.0.0.1:61703)
+[08:12:24] ADMIN Rima muted Tasfiya
+[08:12:25] ADMIN Rima unmuted Tasfiya
+[08:12:58] GROUP Rima created FriendShip
+[08:12:58] INVITE Rima added Tasfiya to FriendShip
+[08:12:58] INVITE Rima added aymaan to FriendShip
+[08:13:23] MSG [FriendShip] Rima: hi everyone😋
+[08:13:43] PM Tasfiya -> aymaan
+[08:14:13] LEAVE Tasfiya
+[08:14:15] LEAVE Rima
+[09:04:52] TIMEOUT aymaan
+[23:52:54] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[23:57:55] Server listening on 0.0.0.0:5000 (UDP heartbeat on 5001)
+[23:58:30] JOIN Rima (127.0.0.1:64355)
+[00:00:12] JOIN Tasfiya (127.0.0.1:55986)
+[00:00:22] MSG [General] Tasfiya: ho
+[00:00:27] DELETE Tasfiya #1
+[00:00:31] MSG [General] Tasfiya: hi
+[00:00:42] MSG [General] Rima: ⟪{"r":{"i":2,"n":"Tasfiya","t":"hi"}}⟫hlw
+[00:01:15] MSG [General] Rima: ⟪{"img":"/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQ
+[00:02:16] JOIN Mariyam (127.0.0.1:52880)
+[00:02:28] PHOTO Mariyam
+[00:02:40] BIO Mariyam
+[00:03:01] ADMIN login Mariyam
+[00:05:32] LEAVE Tasfiya
+[00:05:45] LEAVE Mariyam
+[00:06:23] AUTH FAIL Mariya (127.0.0.1)
+[00:06:36] JOIN Mariyam (127.0.0.1:60678)
+[00:07:09] JOIN Tasfiya (127.0.0.1:62303)
+[00:17:02] ADMIN login Mariyam
+[00:17:17] MSG [General] Mariyam: hi 😊
+[00:17:37] MSG [General] Rima: ⟪{"r":{"i":5,"n":"Mariyam","t":"hi 😊"}}⟫hlw
+[00:31:40] JOIN TT (127.0.0.1:53564)
