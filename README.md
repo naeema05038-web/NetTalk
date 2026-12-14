@@ -1,4 +1,3 @@
-<img width="1266" height="127" alt="image" src="https://github.com/user-attachments/assets/7c2c84ca-0802-498b-b54a-57c4cf15caff" /># NetTalk — Multi-Client TCP Chat System with Admin Controls
 
 ## Project Description
 
