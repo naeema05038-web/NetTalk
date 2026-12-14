@@ -64,5 +64,12 @@ NetTalk/
 ├── emoji/             # Color emoji pictures
 ├── users.db           # SQLite database (auto-created)
 └── chat.log           # Event log (auto-created)
+```
+##How to Run
+#Prerequisites
+pip install pillow
 
-
+python server.py          # 1. Start the server
+python client_gui.py      # 2. Launch GUI client
+python client.py          # 3. (Optional) Terminal client
+python load_test.py 50    # 4. (Optional) Load test
