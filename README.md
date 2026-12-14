@@ -69,7 +69,7 @@ NetTalk/
 #Prerequisites
 pip install pillow
 
-python server.py          # 1. Start the server
-python client_gui.py      # 2. Launch GUI client
-python client.py          # 3. (Optional) Terminal client
-python load_test.py 50    # 4. (Optional) Load test
+- python server.py          # 1. Start the server
+- python client_gui.py      # 2. Launch GUI client
+- python client.py          # 3. (Optional) Terminal client
+- python load_test.py 50    # 4. (Optional) Load test
