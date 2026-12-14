@@ -1,4 +1,4 @@
-# NetTalk — Multi-Client TCP Chat System with Admin Controls
+<img width="1266" height="127" alt="image" src="https://github.com/user-attachments/assets/7c2c84ca-0802-498b-b54a-57c4cf15caff" /># NetTalk — Multi-Client TCP Chat System with Admin Controls
 
 ## Project Description
 
@@ -73,3 +73,28 @@ pip install pillow
 - python client_gui.py      # 2. Launch GUI client
 - python client.py          # 3. (Optional) Terminal client
 - python load_test.py 50    # 4. (Optional) Load test
+
+```
+## 🔌 Application Protocol
+
+Every TCP message is one UTF-8 line ending in a newline.
+
+| Message | Direction | Meaning |
+|---|---|---|
+| `LOGIN / REGISTER nick pw` | C → S | Authentication handshake |
+| `OK / ERR text` | S → C | Handshake result |
+| `/g room text` | C → S | Group message (rate limited) |
+| `MSG id room nick: text` | S → C | Group message delivery |
+| `«json»` prefix | Inside message | Reply, forwarded, image, GIF metadata |
+| `/edit id text`, `/delete id` | C → S | Edit/delete own message |
+| `EDIT / DEL id room...` | S → C | Broadcast update |
+| `/react id emoji`, `REACT...` | Both | Emoji reactions |
+| `/msg user text` | C → S | Private message |
+| `PM id from/to nick: text` | S → C | Private delivery |
+| `/creategroup`, `/invite`, `/join`, `/leave` | C → S | Group management |
+| `USERS ...`, `GROUPS ...` | S → C | People/group list updates |
+| `/setphoto`, `/setbio`, `/profile`, `PHOTO` | Both | Profile media and bio |
+| `/admin pw`, `/kick`, `/ban`, `/mute` | C → S | Admin moderation |
+| `HB nick` | C → S (UDP 5001) | Heartbeat every 2s |
+
+```##
