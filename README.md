@@ -1,4 +1,4 @@
-<img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/39572279-a9c9-45c1-b78f-c410bff71f47" />## NetTalk — Multi-Client TCP Chat System with Admin Controls
+## NetTalk — Multi-Client TCP Chat System with Admin Controls
 
 ## Project Description
 
@@ -26,6 +26,16 @@ The system includes:
 <img width="1912" height="967" alt="image" src="https://github.com/user-attachments/assets/739faaa6-603b-4037-ac47-b586408a9726" />
 <img width="1917" height="987" alt="image" src="https://github.com/user-attachments/assets/e74a1597-76c2-4882-9004-8e6020a215b5" />
 <img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/c204f3b8-ce11-45a5-b8e8-a98eab183a6c" />
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/a0176260-6a02-4605-91d6-447b9224c299" />
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/74c6152e-2c52-4449-a5b9-7b2cc0b7faeb" />
+<img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/126fc63a-0867-4020-a39c-d01e33768f5c" />
+<img width="1801" height="1015" alt="image" src="https://github.com/user-attachments/assets/c877c7c1-c7e5-4d91-b6c2-345149ae0b9a" />
+<img width="1917" height="987" alt="image" src="https://github.com/user-attachments/assets/00b08779-a2a7-438a-94c9-26224f1ea162" />
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/b99a83b8-3296-42de-9230-b9e9c04ce438" />
+<img width="1911" height="937" alt="image" src="https://github.com/user-attachments/assets/2e5bea46-dded-4db8-b373-81d3765d8f47" />
+
+
+
 
 
 
