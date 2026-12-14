@@ -1,4 +1,4 @@
-## NetTalk — Multi-Client TCP Chat System with Admin Controls
+<img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/39572279-a9c9-45c1-b78f-c410bff71f47" />## NetTalk — Multi-Client TCP Chat System with Admin Controls
 
 ## Project Description
 
@@ -13,8 +13,29 @@ The system includes:
 
 ---
 ## 📸 Screenshots
+<img width="1917" height="992" alt="image" src="https://github.com/user-attachments/assets/0de589cf-f8a3-4bd2-8b22-fc4193876540" />
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/19e9f7ca-2781-4992-b4c1-6e1f8da354e6" />
+<img width="1916" height="1025" alt="image" src="https://github.com/user-attachments/assets/10104f44-4d6d-494f-95a1-e7ada29a16de" />
+<img width="1912" height="1016" alt="image" src="https://github.com/user-attachments/assets/2fd7163d-1f90-43e5-8228-2965aa1b75ef" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/87c4361f-49ab-4cd1-858c-e006d1b48075" />
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/9ad59eda-4dac-447c-b334-41ecfe398680" />
+<img width="1912" height="1007" alt="image" src="https://github.com/user-attachments/assets/40878a0e-3766-4efa-ab9a-b2f573abfdd1" />
+<img width="1902" height="1020" alt="image" src="https://github.com/user-attachments/assets/e6bbb0eb-1099-4222-974b-8658567ccc23" />
+<img width="1911" height="1020" alt="image" src="https://github.com/user-attachments/assets/4334a7f6-1b7b-43af-9e41-f022bf5de263" />
+<img width="1911" height="982" alt="image" src="https://github.com/user-attachments/assets/f78ea5ac-5fdb-441a-8fc8-292c6ae2ac9c" />
+<img width="1912" height="967" alt="image" src="https://github.com/user-attachments/assets/739faaa6-603b-4037-ac47-b586408a9726" />
+<img width="1917" height="987" alt="image" src="https://github.com/user-attachments/assets/e74a1597-76c2-4882-9004-8e6020a215b5" />
+<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/c204f3b8-ce11-45a5-b8e8-a98eab183a6c" />
 
-<img width="1266" height="827" alt="image" src="https://github.com/user-attachments/assets/2dd08534-a6f5-45c5-8973-3fca475f0dcc" />
+
+
+
+
+
+
+
+
+
 
 
 
