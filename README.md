@@ -74,12 +74,10 @@ pip install pillow
 - python client.py          # 3. (Optional) Terminal client
 - python load_test.py 50    # 4. (Optional) Load test
 
-```
-## 🔌 Application Protocol
-
+```## 🔌 Application Protocol
 Every TCP message is one UTF-8 line ending in a newline.
 
-| Message | Direction | Meaning |
+|Message | Direction | Meaning |
 |---|---|---|
 | `LOGIN / REGISTER nick pw` | C → S | Authentication handshake |
 | `OK / ERR text` | S → C | Handshake result |
@@ -97,4 +95,34 @@ Every TCP message is one UTF-8 line ending in a newline.
 | `/admin pw`, `/kick`, `/ban`, `/mute` | C → S | Admin moderation |
 | `HB nick` | C → S (UDP 5001) | Heartbeat every 2s |
 
-```##
+```
+##
+🧠 Computer Networks Concepts Demonstrated
+Client-Server Architecture
+
+- TCP sockets (bind, listen, accept, connect)
+
+- Multi-threading with threading.Lock
+
+- TCP vs UDP (chat on TCP, heartbeat on UDP)
+
+- Ports & IP addressing
+
+- Password hashing (TLS as future work)
+
+- Wireshark packet analysis (3-way handshake + UDP heartbeat)
+
+- Load & failure testing
+
+  ```
+##
+🧪 Testing & Verification
+- Wireshark: Filter tcp.port == 5000 for SYN/SYN-ACK/ACK; udp.port == 5001 for heartbeat.
+
+- Load Test: python load_test.py 50 — verify 50 concurrent connections.
+
+- Failure Test: Kill a client mid-chat; server logs TIMEOUT after heartbeat stops.
+
+- Admin Test: Login as admin and test kick/mute/ban.
+
+```##📄 License:Created for educational purposes as part of a Computer Networks course.
