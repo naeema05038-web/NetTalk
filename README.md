@@ -65,5 +65,4 @@ NetTalk/
 ├── users.db           # SQLite database (auto-created)
 └── chat.log           # Event log (auto-created)
 
-##How to Run
 
